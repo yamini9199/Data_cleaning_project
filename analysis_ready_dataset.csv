@@ -1,0 +1,10 @@
+CustomerID,Name,Gender,DateOfBirth,City,Email,JoinDate,ProductCategory,SalesAmount,CustomerAge,JoinYear,JoinMonth
+1001,Rahul Sharma,Male,1998-05-12,Hyderabad,rahul@gmail.com,2023-01-15,Electronics,25000.0,28.0,2023,January
+1002,Priya Reddy,Female,1995-08-21,Vijayawada,priya@gmail.com,2023-02-10,Fashion,4500.0,30.0,2023,February
+1003,Amit Kumar,Male,2000-11-30,Hyderabad,amit@gmail.com,2023-03-05,Electronics,32000.0,25.0,2023,March
+1004,Sneha Rao,Female,,Visakhapatnam,sneha@gmail.com,2023-03-15,Home,8500.0,,2023,March
+1005,Ravi Teja,Male,1997-07-18,Vijayawada,Unknown,2023-04-01,Fashion,6000.0,28.0,2023,April
+1006,Anjali Devi,Female,1994-09-22,Hyderabad,anjali@gmail.com,2023-04-20,Electronics,999999.0,31.0,2023,April
+1007,Kiran Kumar,Male,1999-01-10,Guntur,kiran@gmail.com,2023-05-12,Home,12000.0,27.0,2023,May
+1008,Pooja Singh,Female,2001-03-08,Visakhapatnam,pooja@gmail.com,2023-06-01,Fashion,12000.0,25.0,2023,June
+1009,Rahul Sharma,Male,1998-05-12,Hyderabad,rahul@gmail.com,2023-01-15,Electronics,25000.0,28.0,2023,January
